@@ -1,0 +1,11 @@
+[project]
+name = "customer-satisfaction"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.6",
+    "numpy>=2.3.2",
+    "pandas>=2.3.2",
+    "zenml[server]>=0.84.3",
+]
